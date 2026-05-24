@@ -1,0 +1,8 @@
+*
+!.gitignore
+!src/
+!src/**
+!data/
+!data/**
+__pycache__/
+*.py[cod]
